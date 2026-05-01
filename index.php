@@ -9,11 +9,9 @@ session_start();
 <head>
   <meta charset="UTF-8">
   <title>Alta Frecuencia</title>
-<<<<<<< HEAD
+
   <link rel="stylesheet" href="styles.css"
-=======
-  <link rel="stylesheet" href="styles.css">
->>>>>>> 694c62719c8b026a30de18b5be9e4b0ef95b90bb
+
 </head>
 <body>
 
@@ -21,22 +19,14 @@ session_start();
   <div class="barra-superior"></div>
   <div class="header-caja">
     <div class="logo-caja">
-<<<<<<< HEAD
-      <img src="logo.png" alt="Logo Alta Frecuencia">
-=======
-      <img src="image.jpg" alt="Logo Alta Frecuencia">
->>>>>>> 694c62719c8b026a30de18b5be9e4b0ef95b90bb
+      <img src="image.jpg">
+
     </div>
 
     <nav class="menu">
       <ul>
-<<<<<<< HEAD
         <li><a href="index.php">Inicio</a></li>
         <li><a href="noticias.php">Noticias</a></li>
-=======
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Noticias</a></li>
->>>>>>> 694c62719c8b026a30de18b5be9e4b0ef95b90bb
         <li><a href="#">Sobre Nosotros</a></li>
       </ul>
     </nav>
@@ -49,28 +39,12 @@ session_start();
 </header>
 
   <main>
-<<<<<<< HEAD
-    <section class="bienvenida">
-      <div>
-        <h1>Bienvenidos a Alta Frecuencia</h1>
-        <p>
-          En Alta Frecuencia exploramos los sonidos que marcan tendencias,
-          las historias detrás de los artistas y las canciones que están
-          cambiando la forma en que entendemos la música.
-        </p>
-        <p>
-          Cada semana te traemos nuevos episodios con entrevistas exclusivas,
-          análisis de lanzamientos, debates sobre géneros y cultura musical actual.
-        </p>
-        <button>Saber Más</button>
-      </div>
-    </section>
 
     <section>
       <article></article>
       <article></article>
       <article></article>
-=======
+
      <section class="hero">
         <div class="izquierda"></div>
 
@@ -92,7 +66,7 @@ session_start();
         <article></article>
         <article></article>
         <article></article>
->>>>>>> 694c62719c8b026a30de18b5be9e4b0ef95b90bb
+
     </section>
 
     <section>
